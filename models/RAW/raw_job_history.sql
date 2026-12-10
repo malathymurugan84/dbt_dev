@@ -4,4 +4,4 @@
     )
 }}
 
-select * from MY_DB.MY_SCHEMA.JOB_HISTORY
+select * from {{ source('hr_info', 'job_history') }}

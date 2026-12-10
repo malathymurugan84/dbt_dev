@@ -1,0 +1,19 @@
+version: 2
+
+sources:
+  - name: hr_info
+    database: MY_DB
+    schema: MY_SCHEMA
+    tables:
+      - name: countries
+      - name: departments
+      - name: employees
+      - name: jobs
+      - name: job_history
+      - name: locations
+
+  - name: product_info
+    database: MY_DB
+    schema: MY_SCHEMA
+    tables:
+      - name: regions

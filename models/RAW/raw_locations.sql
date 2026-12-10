@@ -4,4 +4,4 @@
     )
 }}
 
-select * from MY_DB.MY_SCHEMA.LOCATIONS
+select * from {{ source('hr_info', 'locations') }}

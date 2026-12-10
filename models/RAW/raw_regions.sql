@@ -4,4 +4,4 @@
     )
 }}
 
-select * from MY_DB.MY_SCHEMA.REGIONS
+select * from {{ source('product_info', 'regions') }}
