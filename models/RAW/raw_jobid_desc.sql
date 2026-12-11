@@ -1,6 +1,7 @@
 
-
+with code as (
 select * from {{ ref('country_codes') }}
+)
+select * from code
 
 
-select * from {{ ref('jobid_desc') }}
